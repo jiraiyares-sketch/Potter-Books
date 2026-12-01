@@ -1,0 +1,22 @@
+.book-item {
+  list-style: none;
+  margin-bottom: 10px;
+}
+
+.book-item button {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  color: #333;
+}
+
+.book-item button:hover {
+  background: #f0e6d2;
+}
